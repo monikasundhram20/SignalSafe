@@ -1,0 +1,23 @@
+<resources>
+    <color name="ss_primary">#D92D20</color>
+    <color name="ss_primary_dark">#B91C1C</color>
+    <color name="ss_sos_red">#D92D20</color>
+    <color name="ss_sos_mid">#F2A29B</color>
+    <color name="ss_sos_outer">#FDE8E6</color>
+    <color name="ss_amber">#F5A623</color>
+    <color name="ss_ink">#141414</color>
+    <color name="ss_bg">#FFFFFF</color>
+    <color name="ss_surface">#FFFFFF</color>
+    <color name="ss_surface_alt">#F8F9FA</color>
+    <color name="ss_border">#E5E7EB</color>
+    <color name="ss_text_primary">#141414</color>
+    <color name="ss_text_secondary">#6B7280</color>
+    <color name="ss_bubble_out">#141414</color>
+    <color name="ss_bubble_in">#F3F4F6</color>
+    <color name="ss_green">#16A34A</color>
+    <color name="ss_well_medical">#FCE8E8</color>
+    <color name="ss_well_fire">#FEF3C7</color>
+    <color name="ss_well_accident">#E5E7EB</color>
+    <color name="ss_well_flood">#E0F2FE</color>
+    <color name="ss_blue">#0284C7</color>
+</resources>
